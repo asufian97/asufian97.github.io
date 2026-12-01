@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rijal al-Fajr Privacy Policy</title>
+<meta name="description" content="Privacy Policy and account deletion instructions for Rijal al-Fajr by Stillwave Studio.">
+<link rel="icon" href="../images/logo-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <img src="../images/logo-180.png" alt="" width="52" height="52">
+    <a href="https://asufian97.github.io/">STILLWAVE STUDIO</a>
+  </header>
+
+  <main>
+    <h1>Privacy Policy for Rijal al-Fajr</h1>
+    <p class="muted">Rijal al-Fajr · Android app <code>com.stillwavestudio.fajr</code><br>
+    Effective date: 1 December 2026 · Last updated: 1 December 2026</p>
+
+    <div class="card">
+      <strong>Short version.</strong> Rijal al-Fajr has no ads, no ad trackers, and no email or password sign-up.
+      Prayer times are calculated offline on your device from the city you pick, without requesting GPS location.
+      Your prayer journal, alarm settings, and barcode hash stay on your device. Optional Live Rankings use an
+      anonymous <strong>Supabase</strong> account to sync your display name, country, supporter tier, and Fajr
+      check-ins. Purchases are processed by <strong>Google Play</strong>. You can delete your rankings account at any
+      time in the app or by email.
+    </div>
+
+    <p>This policy explains what information the Android app <strong>Rijal al-Fajr</strong> ("the app") uses, why,
+    and the choices you have. The app is made by <strong>Stillwave Studio</strong> ("we", "us"). By using the app you
+    agree to this policy.</p>
+
+    <h2>1. Information stored on your device</h2>
+    <p>The app keeps the following information in private storage on your device so it works offline:</p>
+    <ul>
+      <li>your selected city, calculation method, Asr juristic school, and manual Fajr offset used to compute daily
+      prayer times on your device (the app does not request GPS or device location permissions);</li>
+      <li>your 40-day prayer log, daily checklist items, wake-up times, and alarm preferences (alarm times, selected
+      wake-up mission, difficulty, and custom alarm audio URI);</li>
+      <li>a local SHA-256 hash of a bathroom item barcode if you register one for the Wudu Barcode Scan mission;</li>
+      <li>cached copies of recent leaderboard results for faster loading when offline.</li>
+    </ul>
+    <p>Session tokens used for Live Rankings are stored in the app's preferences file, which is excluded from Android
+    cloud backups and device transfers. Android may include your local prayer database in system backups if you have
+    device backup enabled in Android settings. Clearing app data or uninstalling the app removes all local data.</p>
+
+    <h2>2. Live Rankings (Supabase)</h2>
+    <p>When Live Rankings are enabled, the app signs in with an <strong>anonymous Supabase account</strong> (no email,
+    phone number, or password is collected). To operate the World Top 100, Country Top 100, and Country Battle
+    leaderboards, the app sends the following data over HTTPS to Supabase:</p>
+    <ul>
+      <li>a generated anonymous user ID;</li>
+      <li>the display name and country code you choose;</li>
+      <li>your supporter tier emblem status;</li>
+      <li>synced Fajr check-ins: local date, prayer category (Masjid or Home), and whether you completed the wake-up
+      alarm mission.</li>
+    </ul>
+    <p>Other users of the app can see your chosen display name, country, streak, points, and supporter emblem on the
+    leaderboards. Do not put sensitive personal information in your display name. Supabase processes this data on our
+    behalf according to <a href="https://supabase.com/privacy" rel="noopener">Supabase's Privacy Policy</a>.</p>
+
+    <h2>3. Camera (Wudu Barcode Scan mission)</h2>
+    <p>If you choose the optional Wudu Barcode Scan mission, the app asks for <strong>Camera</strong> permission.
+    Camera frames are processed strictly <strong>on your device</strong> using CameraX and on-device ML Kit barcode
+    scanning to read the barcode value. The app computes a one-way SHA-256 hash of the scanned barcode and saves only
+    that hash and the last four characters as a local label on your device. No camera images or video are saved,
+    shared, or uploaded.</p>
+
+    <h2>4. Sharing Dawn Cards</h2>
+    <p>When you tap Share to export a 9:16 Dawn Card, the app renders a PNG image into its temporary cache folder on
+    your device and opens Android's share menu so you can send it to an app you choose. What happens next is governed
+    by the app you share to.</p>
+
+    <h2>5. Purchases (Google Play)</h2>
+    <p>Optional Rijal Pro and Supporter packs are one-time digital purchases processed by <strong>Google Play</strong>.
+    We do not receive your payment card or billing details. The app receives purchase status and product identifiers
+    from Google Play Billing to unlock Pro features, restore previous purchases, and sync your supporter emblem to Live
+    Rankings. Google's handling of payment data is covered by
+    <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
+
+    <h2>6. No ads, no analytics SDK</h2>
+    <p>Rijal al-Fajr displays no ads, does not use the advertising ID, and includes no third-party advertising or
+    analytics SDK. If the app crashes, Google Play may provide anonymous technical crash diagnostics (device model,
+    Android version, stack trace) under Google's policies.</p>
+
+    <h2>7. Permissions the app uses</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Permission</th><th>Why</th></tr>
+        <tr><td>Exact alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>)</td><td>Scheduling daily auto-shifting Fajr, Tahajjud, wake-up check, and post-Isha prep alarms on time.</td></tr>
+        <tr><td>Full-screen intent (<code>USE_FULL_SCREEN_INTENT</code>)</td><td>Showing the wake-up mission screen over the lock screen when a Fajr or Tahajjud alarm rings.</td></tr>
+        <tr><td>Foreground service (media playback)</td><td>Playing gradual-volume alarm audio and haptics reliably until you complete your wake-up mission.</td></tr>
+        <tr><td>Post notifications</td><td>Showing active alarm controls, 15-minute Fajr confirmation reminders, 5-minute wake-up checks, and night prep reminders.</td></tr>
+        <tr><td>Vibrate, Wake lock &amp; Run at startup</td><td>Vibrating during alarms, keeping the CPU awake while ringing, and rescheduling alarms after reboot or time/timezone changes.</td></tr>
+        <tr><td>Camera (optional)</td><td>On-device barcode scanning only if you use the Wudu Barcode Scan mission (see section 3).</td></tr>
+        <tr><td>Internet &amp; Network state</td><td>Syncing Live Rankings with Supabase and connecting to Google Play Billing for optional purchases.</td></tr>
+        <tr><td>Google Play Billing</td><td>Loading live local prices, purchasing, and restoring optional one-time packs.</td></tr>
+      </table>
+    </div>
+    <p>The app does not request GPS location, contacts, microphone, SMS, call logs, or photo gallery access. If you
+    pick a custom alarm audio file, Android's document picker grants access only to the single audio file you select.</p>
+
+    <h2>8. Children</h2>
+    <p>Rijal al-Fajr is intended for users aged <strong>13 and older</strong> and is not directed at children under 13.
+    We do not knowingly collect personal information from children under 13. If you believe a child under 13 has
+    submitted information through Live Rankings, contact us and we will remove it.</p>
+
+    <h2 id="delete-account">9. Data retention and account deletion</h2>
+    <p>Supabase keeps your anonymous rankings account, profile, and synced Fajr check-ins while Live Rankings remain
+    active. You can delete your rankings account and all synced server data at any time:</p>
+    <ul>
+      <li><strong>In the app:</strong> Open <em>Settings → Privacy and data → Delete rankings account</em> and confirm.
+      This immediately deletes your anonymous Supabase account, rankings profile, and all synced Fajr check-ins, and
+      turns off Live Rankings on your device. Your local prayer journal stays on your device until you clear app
+      storage or uninstall the app.</li>
+      <li><strong>Without the app:</strong> Visit our
+      <a href="delete-account.html">Account Deletion Request page</a> or email
+      <a href="mailto:sufianwp97dot@gmail.com?subject=Delete%20Rijal%20al-Fajr%20Rankings%20Account">sufianwp97dot@gmail.com</a>
+      with your display name and country code. We will locate and permanently delete your rankings account and synced
+      check-ins within 7 days.</li>
+    </ul>
+    <p>Purchase records held by Google Play are managed by Google under your Google account at
+    <a href="https://myaccount.google.com/data-and-privacy" rel="noopener">myaccount.google.com</a>.</p>
+
+    <h2>10. Security</h2>
+    <p>All communication with Supabase and Google Play uses HTTPS encryption in transit. On-device prayer logs and
+    preferences stay in Android's private app storage, and Live Rankings session tokens are excluded from cloud
+    backups. No system is completely immune to risk, but we minimize the data collected and keep sensitive data on your
+    device.</p>
+
+    <h2>11. Your rights</h2>
+    <p>Depending on where you live, you may have rights to access, correct, or delete your personal information and to
+    withdraw consent. You can edit your display name and country in Settings, delete your rankings account in the app
+    or via email, withdraw optional permissions in Android settings, or contact us for help.</p>
+
+    <h2>12. Changes to this policy</h2>
+    <p>We may update this policy when the app changes. The "Last updated" date at the top will reflect the latest
+    revision, and material changes will be noted in the app or on its Google Play listing.</p>
+
+    <h2>13. Contact</h2>
+    <p>Stillwave Studio<br>
+    Email: <a href="mailto:sufianwp97dot@gmail.com">sufianwp97dot@gmail.com</a></p>
+  </main>
+
+  <footer>© 2026 Stillwave Studio</footer>
+</div>
+</body>
+</html>
