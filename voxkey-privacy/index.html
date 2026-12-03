@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoxKey Privacy Policy</title>
+<meta name="description" content="Privacy Policy for VoxKey, an Android AI voice keyboard by Stillwave Studio.">
+<link rel="icon" href="../images/logo-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <img src="../images/logo-180.png" alt="" width="52" height="52">
+    <a href="https://asufian97.github.io/">STILLWAVE STUDIO</a>
+  </header>
+
+  <main>
+  <h1>Privacy Policy for VoxKey</h1>
+  <p class="muted">VoxKey · Android keyboard app <code>com.stillwavestudio.voxkey</code><br>
+  Effective date: 3 December 2026 · Last updated: 3 December 2026</p>
+
+  <div class="card">
+    <strong>Short version.</strong> VoxKey is a keyboard. What you <strong>type</strong> stays on your device. When you
+    use <strong>cloud dictation</strong> or an <strong>AI action</strong>, the recording or the text you chose is sent to
+    our server, which passes it to an AI provider to turn it into text and sends the result back (section 2). Our server
+    does not save your recordings or text. <strong>Offline mode</strong> keeps speech on your device. Voice and AI are
+    switched off in password fields. There are no accounts and no ads.
+  </div>
+
+  <p>This policy explains what information the Android app <strong>VoxKey</strong> ("the app") uses, why, and the choices
+  you have. The app is made by <strong>Stillwave Studio</strong> ("we", "us"). By using the app you agree to this
+  policy.</p>
+
+  <h2>1. Information stored on your device</h2>
+  <p>The app saves the following in its private storage on your device. We do not receive it:</p>
+  <ul>
+    <li>your settings: theme, keyboard size, key shape and spacing, number row, haptics, default tone, language and
+    offline mode;</li>
+    <li>your action pills, your Lexicon (personal dictionary words) and recent emojis;</li>
+    <li>words used for next-word suggestions;</li>
+    <li>a keyboard background picture, if you choose one from your gallery (a copy is kept in the app's storage);</li>
+    <li>GIFs you send, kept briefly in the app's cache so they can be shared into the app you are typing in;</li>
+    <li>local counters of how many cloud words you have used this week and month;</li>
+    <li>your plan and Google Play purchase token, so a paid plan also works offline. The token is encrypted with the
+    Android Keystore.</li>
+  </ul>
+  <p>Text you <strong>type</strong> on the keyboard is processed on your device and is not sent to us. Uninstalling the
+  app, or clearing its data in your phone settings, deletes all of this. The app turns off Android backup, so this data is
+  not copied to your Google backup.</p>
+
+  <h2>2. Cloud dictation and AI actions</h2>
+  <p>When you tap or hold the microphone with offline mode off, or run an AI action such as rewrite, tone change,
+  translate or Command Mode, the app sends to our server:</p>
+  <ul>
+    <li>the <strong>audio recording</strong> of what you said, recorded only while you are dictating;</li>
+    <li>the <strong>text you selected</strong> or dictated, and the instruction for the action;</li>
+    <li>up to 500 characters of your <strong>Lexicon words</strong>, as spelling hints;</li>
+    <li>the <strong>dictation language</strong>, your <strong>plan</strong> and, for paid plans, the
+    <strong>Google Play purchase token</strong>, so the right limits apply;</li>
+    <li>a <strong>Firebase App Check</strong> token (section 4).</li>
+  </ul>
+  <p>Our server passes the audio and text to third-party <strong>AI providers</strong> for speech-to-text and language
+  processing, and sends the result back to the app. We do not save your recordings or text on our server, do not use them
+  for advertising and do not sell them. The AI providers process them on our behalf under their own terms. Like any web
+  server, ours and the providers' see your IP address while the request is handled.</p>
+  <p>The microphone is released as soon as the keyboard closes. The app never records in the background.</p>
+
+  <h2>3. Offline mode</h2>
+  <p>With <strong>Offline mode</strong> on, the app uses Android's speech recognizer instead of our server. On most phones
+  this runs on the device; the speech service is provided by your phone maker or Google, under their privacy policies.
+  AI actions need the internet and are not available offline.</p>
+
+  <h2>4. App security (Firebase App Check)</h2>
+  <p>To stop other apps from using our server, the app uses <strong>Firebase App Check</strong> with
+  <strong>Google Play Integrity</strong>. This checks that requests come from a genuine copy of VoxKey on a genuine
+  device. Google handles the device-integrity data under
+  <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
+
+  <h2>5. Password and sensitive fields</h2>
+  <p>The app detects password fields and turns off voice input and AI actions there. We do not collect passwords or card
+  numbers.</p>
+
+  <h2>6. GIFs</h2>
+  <p>When you open the GIF panel, the app loads GIFs from the public services <strong>nekos.best</strong> and
+  <strong>otakugifs.xyz</strong>. They receive your IP address and the category you pick, not anything you have typed.</p>
+
+  <h2>7. Purchases (Google Play)</h2>
+  <p>VoxKey is free with a weekly cloud word allowance. Optional <strong>Pro</strong> subscriptions (monthly or annual)
+  add more. Subscriptions renew automatically until you cancel them in Google Play. Purchases are processed by
+  <strong>Google Play</strong>; we never see your card or bank details
+  (<a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a>).
+  Google Play shows us records of orders, such as the order number, product, price and country.</p>
+
+  <h2>8. Summary of third-party services</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Service</th><th>Used for</th></tr>
+    <tr><td>VoxKey server (Cloudflare)</td><td>Receiving dictation and AI requests and passing them to AI providers.</td></tr>
+    <tr><td>AI providers</td><td>Speech-to-text and text rewriting, on our behalf.</td></tr>
+    <tr><td>Firebase App Check / Play Integrity</td><td>Checking that requests come from the genuine app.</td></tr>
+    <tr><td>Google Play billing</td><td>Buying and restoring Pro subscriptions.</td></tr>
+    <tr><td>nekos.best, otakugifs.xyz</td><td>GIFs in the GIF panel.</td></tr>
+  </table>
+  </div>
+  <p>The app asks for the <strong>microphone</strong> (for dictation, only while you dictate) and uses the
+  <strong>internet</strong>. It does not access your contacts, camera, SMS, call logs or location, does not use the
+  advertising ID and shows no ads.</p>
+
+  <h2>9. Children</h2>
+  <p>VoxKey is intended for users aged <strong>13 and older</strong> and is not directed at children under 13. We do not
+  knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal
+  information through the app, contact us and we will help remove it.</p>
+
+  <h2>10. Data retention and deletion</h2>
+  <p>We have no accounts and do not keep your recordings or text on our server, so there is nothing for us to delete.
+  Information on your device stays until you clear the app's data or uninstall it. Google Play purchase records are kept
+  according to Google's policies; you can manage them at
+  <a href="https://myaccount.google.com/data-and-privacy" rel="noopener">myaccount.google.com</a>.</p>
+
+  <h2>11. Security</h2>
+  <p>All network requests use HTTPS. Your settings are kept in the app's private storage, which other apps cannot read,
+  and your purchase token is encrypted. No method of storage or transfer is completely secure, but we work to protect the
+  information the app uses.</p>
+
+  <h2>12. Your rights</h2>
+  <p>Depending on where you live, you may have rights to access, correct, delete or object to the use of your personal
+  information. Because we do not hold your data on our servers, most requests are handled by clearing the app's data on
+  your device or through your Google account settings. For anything else, contact us.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>We may update this policy when the app changes. The "Last updated" date at the top will change, and important changes
+  will be announced in the app or on its Google Play page.</p>
+
+  <h2>14. Contact</h2>
+  <p>Stillwave Studio<br>
+  Email: <a href="mailto:sufianwp97dot@gmail.com">sufianwp97dot@gmail.com</a></p>
+  </main>
+
+  <footer>© 2026 Stillwave Studio</footer>
+</div>
+</body>
+</html>
