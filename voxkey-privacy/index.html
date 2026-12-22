@@ -18,10 +18,11 @@
   <main>
   <h1>Privacy Policy for VoxKey</h1>
   <p class="muted">VoxKey · Android keyboard app <code>com.stillwavestudio.voxkey</code><br>
-  Effective date: 3 December 2026 · Last updated: 3 December 2026</p>
+  Effective date: 3 December 2026 · Last updated: 22 December 2026</p>
 
   <div class="card">
-    <strong>Short version.</strong> VoxKey is a keyboard. What you <strong>type</strong> stays on your device. When you
+    <strong>Short version.</strong> VoxKey is a keyboard. What you <strong>type</strong> stays on your device.
+    <strong>Voice typing</strong> uses your phone's own speech service, usually Google's. When you
     use <strong>cloud dictation</strong> or an <strong>AI action</strong>, the recording or the text you chose is sent to
     our server, which passes it to an AI provider to turn it into text and sends the result back (section 2). Our server
     does not save your recordings or text. <strong>Offline mode</strong> keeps speech on your device. Voice and AI are
@@ -49,9 +50,14 @@
   app, or clearing its data in your phone settings, deletes all of this. The app turns off Android backup, so this data is
   not copied to your Google backup.</p>
 
-  <h2>2. Cloud dictation and AI actions</h2>
-  <p>When you tap or hold the microphone with offline mode off, or run an AI action such as rewrite, tone change,
-  translate or Command Mode, the app sends to our server:</p>
+  <h2>2. Voice typing, cloud dictation and AI actions</h2>
+  <p><strong>Voice typing.</strong> When you tap or hold the microphone, the app normally uses the speech service that is
+  set up on your phone, usually Google's. That service listens while you dictate and may send your voice to its provider
+  over the internet to turn it into text. The provider handles it under its own privacy policy, for Google
+  <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. This audio does not go to our server.</p>
+  <p><strong>Cloud dictation and AI actions.</strong> When you dictate a translation, speak a Command Mode edit, dictate
+  while your phone's speech service is not available, or run an AI action such as rewrite, tone change or reply,
+  the app sends to our server what that request needs:</p>
   <ul>
     <li>the <strong>audio recording</strong> of what you said, recorded only while you are dictating;</li>
     <li>the <strong>text you selected</strong> or dictated, and the instruction for the action;</li>
@@ -96,6 +102,7 @@
   <div class="table-wrap">
   <table>
     <tr><th>Service</th><th>Used for</th></tr>
+    <tr><td>Your phone's speech service (usually Google)</td><td>Turning speech into text for voice typing and offline mode.</td></tr>
     <tr><td>VoxKey server (Cloudflare)</td><td>Receiving dictation and AI requests and passing them to AI providers.</td></tr>
     <tr><td>AI providers</td><td>Speech-to-text and text rewriting, on our behalf.</td></tr>
     <tr><td>Firebase App Check / Play Integrity</td><td>Checking that requests come from the genuine app.</td></tr>
