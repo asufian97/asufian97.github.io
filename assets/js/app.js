@@ -261,9 +261,9 @@
     const total = visibleGames + visibleApps;
     if (emptyState) emptyState.classList.toggle('is-visible', total === 0);
     if (catalogStatus) {
-      catalogStatus.textContent = total === 12 && !q && activeFilter === 'all'
-        ? 'Showing all 12 releases (7 games and 5 apps).'
-        : `Showing ${total} of 12 releases.`;
+      catalogStatus.textContent = total === 13 && !q && activeFilter === 'all'
+        ? 'Showing all 13 releases (8 games and 5 apps).'
+        : `Showing ${total} of 13 releases.`;
     }
   }
 
